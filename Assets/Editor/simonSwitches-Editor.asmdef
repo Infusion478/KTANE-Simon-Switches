@@ -1,0 +1,10 @@
+{
+  "name": "simonSwitches-Editor",
+  "references": [
+    "simonSwitches"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}

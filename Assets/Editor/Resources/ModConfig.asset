@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 615501dbe4f3fe94fbf4b564abb10237, type: 3}
+  m_Name: ModConfig
+  m_EditorClassIdentifier: 
+  id: simonSwitches
+  title: Simon Switches
+  author: Infusion
+  description: 'Turn it on. Switch to the proper manual.
+
+
+    Respond with directions taken from two flipped stages, potentially switching them
+    while inputting.
+
+
+    Module made for GhostSalt for Secret Santa 3. :white_heart:
+
+    This was the received prompt:
+
+    "Make a module that has had software and/or hardware changes done to it to make
+    it have a completely different solving process than it had before. The module
+    you make the changes to doesn''t need to exist, and the defuser needs to be able
+    to tell that it wasn''t designed to do what it does now."
+
+
+    Manual can be found at ktane.timwi.de or in the bundled manuals folder.
+
+    Source code is at https://github.com/Infusion478/KTANE-Simon-Switches
+
+
+    Comes with Twitch Plays, colorblind, and rule seed support.'
+  version: 1.0
+  outputFolder: build
+  previewImage: {fileID: 2800000, guid: 81884465f8d13f948b35d7f737f268eb, type: 3}
