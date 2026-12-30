@@ -37,6 +37,6 @@ MonoBehaviour:
 
 
     Comes with Twitch Plays, colorblind, and rule seed support.'
-  version: 1.0
+  version: 1.0.1
   outputFolder: build
   previewImage: {fileID: 2800000, guid: 81884465f8d13f948b35d7f737f268eb, type: 3}

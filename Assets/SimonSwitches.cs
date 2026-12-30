@@ -193,7 +193,7 @@ public class SimonSwitches : MonoBehaviour {
                                     buttonsToFlash[j] = new[] {4, 5, 6};
                                     break;
                               }
-                           else { // Three buttons flashing
+                           else { // Two buttons flashing
                               int flash1, flash2;
                               if (j < 5) {
                                  flash1 = Rnd.Range(0, 4);
@@ -202,7 +202,7 @@ public class SimonSwitches : MonoBehaviour {
                                  flash1 = Rnd.Range(4, 8);
                                  do flash2 = Rnd.Range(4, 8); while (flash2 == flash1);
                               }
-                              if (flash1 > flash2 || flash1 - flash2 == 3) {
+                              if ((flash1 + 1) % 4 > (flash2 + 1) % 4) {
                                  int temp = flash1;
                                  flash1 = flash2;
                                  flash2 = temp;
